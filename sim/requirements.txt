@@ -2,3 +2,4 @@ cadquery-ocp  # nur für sim/extract.py
 numpy
 pyvista
 imageio
+imageio-ffmpeg  # Video-Export (--video)
