@@ -1,0 +1,338 @@
+{
+  "links": {
+    "body": {
+      "parts": [
+        "=>[0:1:1:92]",
+        "Bein Neu v3(Spiegeln):1/Knie v3(Spiegeln):1/servo v7(Spiegeln):2/Tower Pro MG92B v1(Spiegeln):1/MG92B(Spiegeln):1/rotor(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):1/Knie v3(Spiegeln):1/servo v7(Spiegeln):2/MotorKopplung v2(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Knie v3(Spiegeln):1/servo v7(Spiegeln):2/Tower Pro MG92B v1(Spiegeln):1/MG92B(Spiegeln):1/rotor(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Knie v3(Spiegeln):1/servo v7(Spiegeln):2/MotorKopplung v2(Spiegeln):1",
+        "Bein Neu v7:1/Knie v5:1/servo v7:1/Tower Pro MG92B v1:1/MG92B:1/rotor:1",
+        "Bein Neu v7:1/Knie v5:1/servo v7:1/MotorKopplung v2:1",
+        "Bein Neu v7:2/Knie v5:1/servo v7:1/Tower Pro MG92B v1:1/MG92B:1/rotor:1",
+        "Bein Neu v7:2/Knie v5:1/servo v7:1/MotorKopplung v2:1"
+      ],
+      "volume_cm3": 145.88
+    },
+    "leg0_knie": {
+      "parts": [
+        "Bein Neu v3(Spiegeln):1/Knie v3(Spiegeln):1/Knie(Spiegeln):1/Knie1(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):1/Knie v3(Spiegeln):1/servo v7(Spiegeln):2/Tower Pro MG92B v1(Spiegeln):1/MG92B(Spiegeln):1/stator(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/servo v7(Spiegeln):3/Tower Pro MG92B v1(Spiegeln):1/MG92B(Spiegeln):1/rotor(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/servo v7(Spiegeln):3/MotorKopplung v2(Spiegeln):1"
+      ],
+      "volume_cm3": 20.88
+    },
+    "leg0_wade": {
+      "parts": [
+        "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/servo v7(Spiegeln):1/Tower Pro MG92B v1(Spiegeln):1/MG92B(Spiegeln):1/stator(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/servo v7(Spiegeln):3/Tower Pro MG92B v1(Spiegeln):1/MG92B(Spiegeln):1/stator(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/Bein_PCB v4(Spiegeln):1/PinHeader_1x04_P2.54mm_Horizontal(Spiegeln):1/SOLID(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/Bein_PCB v4(Spiegeln):1/PinHeader_1x06_P2.54mm_Horizontal(Spiegeln):1/SOLID (1)(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/Bein_PCB v4(Spiegeln):1/COMPOUND(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/Bein_PCB v4(Spiegeln):1/DS1071-1x4 v1(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/Bein_PCB v4(Spiegeln):1/DS1071-1x3 v1(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/Bein_PCB v4(Spiegeln):1/DS1071-1x3 v1(Spiegeln):2",
+        "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/SChaleWadeUnten(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/SchaleWadeOben(Spiegeln):1"
+      ],
+      "volume_cm3": 31.43
+    },
+    "leg0_fuss": {
+      "parts": [
+        "Bein Neu v3(Spiegeln):1/Fuss v2(Spiegeln):1/Fuß(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/servo v7(Spiegeln):1/Tower Pro MG92B v1(Spiegeln):1/MG92B(Spiegeln):1/rotor(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/servo v7(Spiegeln):1/MotorKopplung v2(Spiegeln):1"
+      ],
+      "volume_cm3": 14.19
+    },
+    "leg1_knie": {
+      "parts": [
+        "Bein Neu v3(Spiegeln):2/Knie v3(Spiegeln):1/Knie(Spiegeln):1/Knie1(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Knie v3(Spiegeln):1/servo v7(Spiegeln):2/Tower Pro MG92B v1(Spiegeln):1/MG92B(Spiegeln):1/stator(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/servo v7(Spiegeln):3/Tower Pro MG92B v1(Spiegeln):1/MG92B(Spiegeln):1/rotor(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/servo v7(Spiegeln):3/MotorKopplung v2(Spiegeln):1"
+      ],
+      "volume_cm3": 20.88
+    },
+    "leg1_wade": {
+      "parts": [
+        "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/servo v7(Spiegeln):1/Tower Pro MG92B v1(Spiegeln):1/MG92B(Spiegeln):1/stator(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/servo v7(Spiegeln):3/Tower Pro MG92B v1(Spiegeln):1/MG92B(Spiegeln):1/stator(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/Bein_PCB v4(Spiegeln):1/PinHeader_1x04_P2.54mm_Horizontal(Spiegeln):1/SOLID(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/Bein_PCB v4(Spiegeln):1/PinHeader_1x06_P2.54mm_Horizontal(Spiegeln):1/SOLID (1)(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/Bein_PCB v4(Spiegeln):1/COMPOUND(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/Bein_PCB v4(Spiegeln):1/DS1071-1x4 v1(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/Bein_PCB v4(Spiegeln):1/DS1071-1x3 v1(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/Bein_PCB v4(Spiegeln):1/DS1071-1x3 v1(Spiegeln):2",
+        "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/SChaleWadeUnten(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/SchaleWadeOben(Spiegeln):1"
+      ],
+      "volume_cm3": 31.43
+    },
+    "leg1_fuss": {
+      "parts": [
+        "Bein Neu v3(Spiegeln):2/Fuss v2(Spiegeln):1/Fuß(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/servo v7(Spiegeln):1/Tower Pro MG92B v1(Spiegeln):1/MG92B(Spiegeln):1/rotor(Spiegeln):1",
+        "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/servo v7(Spiegeln):1/MotorKopplung v2(Spiegeln):1"
+      ],
+      "volume_cm3": 14.19
+    },
+    "leg2_knie": {
+      "parts": [
+        "Bein Neu v7:1/Knie v5:1/Knie:1/Knie1:1",
+        "Bein Neu v7:1/Knie v5:1/servo v7:1/Tower Pro MG92B v1:1/MG92B:1/stator:1",
+        "Bein Neu v7:1/Wade v10:1/servo v7:2/Tower Pro MG92B v1:1/MG92B:1/rotor:1",
+        "Bein Neu v7:1/Wade v10:1/servo v7:2/MotorKopplung v2:1"
+      ],
+      "volume_cm3": 20.88
+    },
+    "leg2_wade": {
+      "parts": [
+        "Bein Neu v7:1/Wade v10:1/servo v7:1/Tower Pro MG92B v1:1/MG92B:1/stator:1",
+        "Bein Neu v7:1/Wade v10:1/servo v7:2/Tower Pro MG92B v1:1/MG92B:1/stator:1",
+        "Bein Neu v7:1/Wade v10:1/Bein_PCB v4:1/PinHeader_1x04_P2.54mm_Horizontal:1/SOLID:1",
+        "Bein Neu v7:1/Wade v10:1/Bein_PCB v4:1/PinHeader_1x06_P2.54mm_Horizontal:1/SOLID (1):1",
+        "Bein Neu v7:1/Wade v10:1/Bein_PCB v4:1/COMPOUND:1",
+        "Bein Neu v7:1/Wade v10:1/Bein_PCB v4:1/DS1071-1x4 v1:1",
+        "Bein Neu v7:1/Wade v10:1/Bein_PCB v4:1/DS1071-1x3 v1:1",
+        "Bein Neu v7:1/Wade v10:1/Bein_PCB v4:1/DS1071-1x3 v1:2",
+        "Bein Neu v7:1/Wade v10:1/SChaleWadeUnten:1",
+        "Bein Neu v7:1/Wade v10:1/SchaleWadeOben:1"
+      ],
+      "volume_cm3": 31.43
+    },
+    "leg2_fuss": {
+      "parts": [
+        "Bein Neu v7:1/Fuss v11:1/Fuß:1",
+        "Bein Neu v7:1/Wade v10:1/servo v7:1/Tower Pro MG92B v1:1/MG92B:1/rotor:1",
+        "Bein Neu v7:1/Wade v10:1/servo v7:1/MotorKopplung v2:1"
+      ],
+      "volume_cm3": 14.19
+    },
+    "leg3_knie": {
+      "parts": [
+        "Bein Neu v7:2/Knie v5:1/Knie:1/Knie1:1",
+        "Bein Neu v7:2/Knie v5:1/servo v7:1/Tower Pro MG92B v1:1/MG92B:1/stator:1",
+        "Bein Neu v7:2/Wade v10:1/servo v7:2/Tower Pro MG92B v1:1/MG92B:1/rotor:1",
+        "Bein Neu v7:2/Wade v10:1/servo v7:2/MotorKopplung v2:1"
+      ],
+      "volume_cm3": 20.88
+    },
+    "leg3_wade": {
+      "parts": [
+        "Bein Neu v7:2/Wade v10:1/servo v7:1/Tower Pro MG92B v1:1/MG92B:1/stator:1",
+        "Bein Neu v7:2/Wade v10:1/servo v7:2/Tower Pro MG92B v1:1/MG92B:1/stator:1",
+        "Bein Neu v7:2/Wade v10:1/Bein_PCB v4:1/PinHeader_1x04_P2.54mm_Horizontal:1/SOLID:1",
+        "Bein Neu v7:2/Wade v10:1/Bein_PCB v4:1/PinHeader_1x06_P2.54mm_Horizontal:1/SOLID (1):1",
+        "Bein Neu v7:2/Wade v10:1/Bein_PCB v4:1/COMPOUND:1",
+        "Bein Neu v7:2/Wade v10:1/Bein_PCB v4:1/DS1071-1x4 v1:1",
+        "Bein Neu v7:2/Wade v10:1/Bein_PCB v4:1/DS1071-1x3 v1:1",
+        "Bein Neu v7:2/Wade v10:1/Bein_PCB v4:1/DS1071-1x3 v1:2",
+        "Bein Neu v7:2/Wade v10:1/SChaleWadeUnten:1",
+        "Bein Neu v7:2/Wade v10:1/SchaleWadeOben:1"
+      ],
+      "volume_cm3": 31.43
+    },
+    "leg3_fuss": {
+      "parts": [
+        "Bein Neu v7:2/Fuss v11:1/Fuß:1",
+        "Bein Neu v7:2/Wade v10:1/servo v7:1/Tower Pro MG92B v1:1/MG92B:1/rotor:1",
+        "Bein Neu v7:2/Wade v10:1/servo v7:1/MotorKopplung v2:1"
+      ],
+      "volume_cm3": 14.19
+    }
+  },
+  "joints": {
+    "leg0": {
+      "name": "Bein Neu v3(Spiegeln):1",
+      "hip": {
+        "point": [
+          69.09955313015229,
+          -42.88991350060412,
+          0.000641633515719775
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "servo": "Bein Neu v3(Spiegeln):1/Knie v3(Spiegeln):1/servo v7(Spiegeln):2"
+      },
+      "knee": {
+        "point": [
+          113.10044669104052,
+          -24.98935845586509,
+          -17.89991341121587
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "servo": "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/servo v7(Spiegeln):3"
+      },
+      "ankle": {
+        "point": [
+          126.16466527569052,
+          10.905660345383868,
+          17.899913590191055
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "servo": "Bein Neu v3(Spiegeln):1/Wade v10(Spiegeln):1/servo v7(Spiegeln):1"
+      },
+      "foot_tip": [
+        179.9091337521193,
+        -97.81530232055579,
+        -0.02922547966007171
+      ]
+    },
+    "leg1": {
+      "name": "Bein Neu v3(Spiegeln):2",
+      "hip": {
+        "point": [
+          -69.09955313000452,
+          -42.88991350083124,
+          -0.0006416335157908293
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "servo": "Bein Neu v3(Spiegeln):2/Knie v3(Spiegeln):1/servo v7(Spiegeln):2"
+      },
+      "knee": {
+        "point": [
+          -113.10044669095169,
+          -24.989358456236797,
+          17.899913411215767
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "servo": "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/servo v7(Spiegeln):3"
+      },
+      "ankle": {
+        "point": [
+          -126.16466527571966,
+          10.905660344969219,
+          -17.89991359019119
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "servo": "Bein Neu v3(Spiegeln):2/Wade v10(Spiegeln):1/servo v7(Spiegeln):1"
+      },
+      "foot_tip": [
+        -179.90913375179105,
+        -97.81530232114702,
+        0.029225479660006312
+      ]
+    },
+    "leg2": {
+      "name": "Bein Neu v7:1",
+      "hip": {
+        "point": [
+          0.0006416335421697283,
+          -42.88991350071757,
+          69.09955313012708
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "servo": "Bein Neu v7:1/Knie v5:1/servo v7:1"
+      },
+      "knee": {
+        "point": [
+          -17.89991341121912,
+          -24.98935845608004,
+          113.1004466910484
+        ],
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "servo": "Bein Neu v7:1/Wade v10:1/servo v7:2"
+      },
+      "ankle": {
+        "point": [
+          17.899913590127355,
+          10.905660345209414,
+          126.1646652757556
+        ],
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "servo": "Bein Neu v7:1/Wade v10:1/servo v7:1"
+      },
+      "foot_tip": [
+        -0.02922547954330745,
+        -97.81530232084816,
+        179.90913375200668
+      ]
+    },
+    "leg3": {
+      "name": "Bein Neu v7:2",
+      "hip": {
+        "point": [
+          -0.0006416333937337981,
+          -42.88991350071751,
+          -69.09955313012748
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "servo": "Bein Neu v7:2/Knie v5:1/servo v7:1"
+      },
+      "knee": {
+        "point": [
+          17.899913411308415,
+          -24.989358456021403,
+          -113.10044669104518
+        ],
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "servo": "Bein Neu v7:2/Wade v10:1/servo v7:2"
+      },
+      "ankle": {
+        "point": [
+          -17.899913590157524,
+          10.905660345147233,
+          -126.16466527575395
+        ],
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "servo": "Bein Neu v7:2/Wade v10:1/servo v7:1"
+      },
+      "foot_tip": [
+        0.029225479872443613,
+        -97.81530232085126,
+        -179.9091337520045
+      ]
+    }
+  },
+  "up_axis": "y",
+  "units": "mm"
+}

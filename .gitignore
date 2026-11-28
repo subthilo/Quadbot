@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.DS_Store
+
+# gerenderte Videos lassen sich jederzeit neu erzeugen
+*.mp4
+*.gif

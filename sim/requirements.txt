@@ -1,0 +1,4 @@
+cadquery-ocp  # nur für sim/extract.py
+numpy
+pyvista
+imageio
